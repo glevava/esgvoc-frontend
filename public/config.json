@@ -1,0 +1,32 @@
+{
+  "projects": {
+    "cmip6": {
+      "label": "CMIP6",
+      "color": "#458262"
+    },
+    "cmip6plus": {
+      "label": "CMIP6 plus",
+      "color": "#D9730F"
+    },
+    "obs4ref": {
+      "label": "Obs4REF",
+      "color": "#6495ED"
+    },
+    "cmip7": {
+      "label": "CMIP7",
+      "color": "#FF0000"
+    },
+    "cordex-cmip6": {
+      "label": "CORDEX-CMIP6",
+      "color": "#00FF00"
+    },
+    "input4mip": {
+      "label": "Input4MIP",
+      "color": "#0000FF"
+    },
+    "emd": {
+      "label": "EMD",
+      "color": "#FF00FF"
+    }
+  }
+}

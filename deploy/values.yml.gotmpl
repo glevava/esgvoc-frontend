@@ -1,0 +1,16 @@
+appName: es-vocab-app
+host: es-vocab-app.demo-dedibox.logilab.fr
+image:
+  repo: {{ requiredEnv "CI_REGISTRY_IMAGE" }}
+  tag: {{ requiredEnv "CI_COMMIT_HG_SHORT_SHA" | quote }}
+port: 3000
+
+ingress:
+  noindex: true
+  clusterIssuer: null
+  tlsSecret: false
+
+registryCred:
+  registry: registry.logilab.fr
+  username: {{ requiredEnv "CI_DEPLOY_USER" | quote }}
+  password: {{ requiredEnv "CI_DEPLOY_PASSWORD" | quote }}

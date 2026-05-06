@@ -1,0 +1,15 @@
+environments:
+  production:
+
+repositories:
+  - name: logilab
+    url: https://helm.logilab.fr
+
+releases:
+  - name: es-vocab-app
+    namespace: es-vocab
+    createNamespace: false
+    chart: logilab/web-app
+    version: 1.1.0
+    values:
+      - values.yml.gotmpl
